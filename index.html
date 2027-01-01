@@ -32,15 +32,54 @@ footer{background:#04110d;color:#aeb9af;padding:35px 9%;display:flex;justify-con
 @media(max-width:760px){.intro-skip{right:16px;bottom:16px}.to-top{right:14px;bottom:14px;width:42px;height:42px}header{padding:20px 6%}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:72px;left:5%;right:5%;padding:25px;background:#0a2119;border:1px solid #ffffff20;border-radius:15px;flex-direction:column;align-items:stretch;gap:22px}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{padding:140px 7% 120px;background-position:58% center}.hero-note{display:none}section{padding:80px 7%}.about,.contact{grid-template-columns:1fr;gap:40px}.about-visual{min-height:350px;order:2}.services-heading{display:block}.service-grid{grid-template-columns:1fr}.service{min-height:230px}.contact-form{padding:25px}footer{padding:30px 7%;align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
+
+/* Customer journey and FAQ */
+.process{background:linear-gradient(145deg,#f7f5ee,#e9eee6);position:relative;overflow:hidden}
+.process-heading{max-width:680px;margin-bottom:42px}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.process-step{padding:30px 28px 32px;border:1px solid #dce4d9;border-radius:8px 38px 8px 8px;background:#ffffffa8;box-shadow:0 12px 35px #10251c08;transition:transform .25s,box-shadow .25s}
+.process-step:hover{transform:translateY(-5px);box-shadow:0 18px 42px #10251c12}
+.process-step>span{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid #d5b56b;border-radius:50%;color:var(--emerald);font-size:11px;font-weight:700}
+.process-step h3{font-family:'Playfair Display',serif;font-size:24px;font-weight:500;margin:25px 0 10px}
+.process-step p{font-size:13px;line-height:1.8;color:#68766c}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:start;background:#f8f7f1}
+.faq-list{display:grid;gap:12px}
+.faq-item{padding:20px 22px;border:1px solid #dfe5dc;border-radius:8px 26px 8px 8px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.faq-item[open]{border-color:#d5b56b;box-shadow:0 12px 30px #10251c0b}
+.faq-item summary{cursor:pointer;list-style:none;font-family:'Playfair Display',serif;font-size:19px;color:var(--ink);padding-right:25px;position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";position:absolute;right:0;top:-2px;color:var(--emerald);font-family:'DM Sans',sans-serif;font-size:23px}
+.faq-item[open] summary:after{content:"−"}
+.faq-item p{color:#68766c;font-size:13px;line-height:1.8;padding-top:14px;max-width:650px}
+.nav-links .nav-cta{transition:background .2s,color .2s}
+.nav-links .nav-cta:hover{background:var(--gold);color:var(--forest)}
+@media(max-width:760px){.process-grid{grid-template-columns:1fr}.process-step{padding:25px}.faq{grid-template-columns:1fr;gap:30px}.faq-item{padding:18px}}
 </style>
 </head>
 <body><a class="skip-link" href="#main-content">Skip to content</a><div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <div id="intro" aria-label="Garden of Eden Tech introduction"><div class="water"></div><div class="splash"></div><div class="intro-content"><div class="logo-mark">E</div><div class="intro-name">GARDEN OF EDEN</div><div class="intro-sub">TECH (PTY) LTD</div></div><button class="intro-skip" id="skipIntro" type="button">Skip introduction ↗</button></div>
-<header><a class="brand" href="#home">GARDEN <span>OF EDEN</span></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="#contact" class="nav-cta">Request a quote ↗</a></nav></header>
+<header><a class="brand" href="#home">GARDEN <span>OF EDEN</span></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our process</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#contact" class="nav-cta">Request a quote ↗</a></nav></header>
 <main id="main-content">
 <section class="hero" id="home"><div class="hero-content reveal"><div class="eyebrow">Garden of Eden Tech (Pty) Ltd</div><h1>Where quality<br>flows <em>naturally.</em></h1><p class="hero-copy">Professional plumbing and property solutions, delivered with care, precision and a commitment to doing things properly.</p><div class="actions"><a class="btn btn-gold" href="#contact">Start an enquiry ↗</a><a class="btn btn-outline" href="https://wa.me/c/27612837091" target="_blank" rel="noopener noreferrer">View our catalogue ↗</a><a class="btn btn-outline" href="#services">Explore our services</a></div></div><div class="hero-note">Reliable work. Thoughtful service.</div></section>
 <section class="about" id="about"><div class="about-visual reveal"><div class="about-tag">Built on trust.</div></div><div class="about-text reveal"><div class="section-kicker">A better standard</div><h2 class="section-title">Good work should speak for itself.</h2><div class="about-line"></div><p class="section-copy">Garden of Eden Tech (Pty) Ltd is focused on delivering dependable plumbing and property services. We believe in clear communication, careful workmanship and solutions that make a meaningful difference.</p><p class="section-copy">From the first enquiry to the final handover, our aim is to make every project feel straightforward and professionally managed.</p></div></section>
+<section class="process" id="process">
+<div class="process-heading reveal"><div class="section-kicker">A clear way forward</div><h2 class="section-title">From first message<br>to finished work.</h2><p class="section-copy">A straightforward enquiry process, with communication at every step.</p></div>
+<div class="process-grid">
+<article class="process-step reveal"><span>01</span><h3>Tell us what you need</h3><p>Share the service you are looking for, a short description and how best to reach you.</p></article>
+<article class="process-step reveal"><span>02</span><h3>Discuss the details</h3><p>The team can review your enquiry, ask any necessary questions and discuss the next steps.</p></article>
+<article class="process-step reveal"><span>03</span><h3>Confirm the way forward</h3><p>Once the scope and arrangements are clear, you can agree on the work before it begins.</p></article>
+</div>
+</section>
 <section class="services" id="services"><div class="services-heading reveal"><div><div class="section-kicker">What we do</div><h2 class="section-title">Practical solutions.<br>Lasting confidence.</h2></div><p class="section-copy">Get in touch to discuss your requirements and find the right solution for your property.</p></div><div class="service-grid"><article class="service reveal"><div class="service-number">01 / PLUMBING</div><h3>Plumbing solutions</h3><p>Professional plumbing services for property needs, maintenance and improvements.</p></article><article class="service reveal"><div class="service-number">02 / REPAIRS</div><h3>Repairs & maintenance</h3><p>Attention to property issues with a focus on dependable, practical solutions.</p></article><article class="service reveal"><div class="service-number">03 / INSTALLATIONS</div><h3>Installations</h3><p>Installation support for plumbing and related property requirements.</p></article><article class="service reveal"><div class="service-number">04 / PROPERTY</div><h3>Property services</h3><p>Discuss your project with our team and let us understand what your property needs.</p></article></div></section>
+<section class="faq" id="faq">
+<div class="faq-intro reveal"><div class="section-kicker">A few helpful answers</div><h2 class="section-title">Before you get in touch.</h2><p class="section-copy">If you are unsure what to include in your enquiry, these quick answers can help.</p></div>
+<div class="faq-list">
+<details class="faq-item reveal"><summary>What should I include in my enquiry?</summary><p>Tell us what service you need, where the work is required, what is happening and how we can contact you. Photos can also help when you continue the conversation on WhatsApp.</p></details>
+<details class="faq-item reveal"><summary>Can I ask for a quote?</summary><p>Yes. Send through the details of your project so the team can discuss the requirements and the next steps with you.</p></details>
+<details class="faq-item reveal"><summary>Do you handle both plumbing and property-related requests?</summary><p>The website lists plumbing solutions, repairs and maintenance, installations and property services. Contact the team to confirm whether your particular job can be accommodated.</p></details>
+<details class="faq-item reveal"><summary>How do I see the business catalogue?</summary><p>Use the View our catalogue link to open the Garden of Eden Tech WhatsApp Business catalogue.</p></details>
+</div>
+</section>
 <section class="statement"><div class="section-kicker reveal">The Garden of Eden standard</div><h2 class="section-title reveal">A little more care.<br>A lot more confidence.</h2><p class="reveal">Every detail matters. We value professionalism, honest communication and work that is approached with purpose.</p></section>
 <section class="contact" id="contact"><div class="reveal"><div class="section-kicker">Let's talk</div><h2 class="section-title">Tell us what you need.</h2><p class="section-copy">Have a plumbing or property project in mind? Send an enquiry and provide a few details. The team can follow up with you.</p><div class="contact-details"><div class="contact-item"><small>Company</small><strong>Garden of Eden Tech (Pty) Ltd</strong></div><div class="contact-item"><small>Service enquiries</small><strong>Use the enquiry form</strong></div></div></div>
 <form class="contact-form reveal" id="enquiryForm"><h3>Make an enquiry</h3><div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Full name"></div><div class="field"><label for="phone">Contact number</label><input id="phone" name="phone" required type="tel" placeholder="Your phone number"></div><div class="field"><label for="service">What do you need?</label><select id="service" name="service" required><option value="">Choose a service</option><option>Plumbing solutions</option><option>Repairs & maintenance</option><option>Installations</option><option>Property services</option><option>Other enquiry</option></select></div><div class="field"><label for="message">Tell us a little more</label><textarea id="message" name="message" required placeholder="Describe your project or issue..."></textarea></div><button class="btn btn-gold" type="submit">Send enquiry via WhatsApp ↗</button></form></section>
