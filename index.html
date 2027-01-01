@@ -362,6 +362,10 @@ header .brand{position:relative;z-index:2}
  .nav-links .nav-cta{text-align:center;margin-top:7px;padding:13px}
 }
 
+/* Lock page navigation to vertical scrolling only */
+html,body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-y}
+body{position:relative}
+#main-content,main,section,footer{max-width:100%;touch-action:pan-y}
 /* Keep navigation integrated into the green hero — never floating over light sections */
 header,header.scrolled{position:absolute;top:0;left:0;width:100%;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:22px var(--page-gutter,6%)!important}
 .nav-links{position:static;display:flex;align-items:center;gap:clamp(12px,1.5vw,23px);padding:0;border:0;border-radius:0;background:transparent;backdrop-filter:none;box-shadow:none;font-size:12px}
