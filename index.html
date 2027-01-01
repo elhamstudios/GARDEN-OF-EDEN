@@ -323,11 +323,29 @@ footer{padding-left:var(--page-gutter);padding-right:var(--page-gutter)}
  .hero:before{right:1%;width:min(43vw,470px)}
 }
 
+
+/* Our Work portfolio — ready for future connected project uploads */
+.work{position:relative;overflow:hidden;background:linear-gradient(135deg,#f4f3eb 0%,#e8eee5 100%)}
+.work:before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-190px;border:1px solid #d5b56b55;border-radius:50%;box-shadow:0 0 0 24px #d5b56b0b,0 0 0 52px #d5b56b08;pointer-events:none}
+.work-inner{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto}
+.work-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-bottom:42px}
+.work-heading .section-copy{max-width:430px;margin:0 0 5px}
+.work-empty{position:relative;min-height:300px;display:grid;place-items:center;text-align:center;padding:54px 28px;border:1px solid #b9c9b8;border-radius:12px 72px 12px 12px;background:linear-gradient(145deg,#fffdf7e8,#f5f7f0e8);box-shadow:0 24px 65px #10251c0b;overflow:hidden}
+.work-empty:before,.work-empty:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #d5b56b45;border-radius:50%;pointer-events:none}
+.work-empty:before{left:-130px;top:-140px;box-shadow:0 0 0 18px #d5b56b0b}
+.work-empty:after{right:-145px;bottom:-155px;box-shadow:0 0 0 18px #1d75510a}
+.work-empty-mark{width:58px;height:58px;display:grid;place-items:center;margin:0 auto 20px;border:1px solid #d5b56b;border-radius:50%;color:var(--emerald);font-size:25px;background:#fffdf5}
+.work-empty h3{font-family:'Playfair Display',serif;font-size:clamp(25px,3vw,36px);font-weight:500;color:var(--ink);margin-bottom:10px}
+.work-empty p{max-width:480px;margin:0 auto;color:#68766c;font-size:13px;line-height:1.8}
+.work-status{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 14px;border:1px solid #d5b56b80;border-radius:30px;color:#526657;background:#fffdf5;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.work-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#b9954c;box-shadow:0 0 0 4px #d5b56b22}
+@media(min-width:761px){.work-heading{align-items:flex-end}.work-empty{min-height:340px}}
+@media(max-width:760px){.work-heading{display:block;margin-bottom:28px}.work-heading .section-copy{margin-top:16px}.work-empty{min-height:270px;padding:42px 22px;border-radius:10px 42px 10px 10px}}
 </style>
 </head>
 <body><a class="skip-link" href="#main-content">Skip to content</a><div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <div id="intro" aria-label="Garden of Eden Tech introduction"><div class="intro-orbit" aria-hidden="true"></div><div class="waterline" aria-hidden="true"></div><div class="intro-ripple" aria-hidden="true"></div><div class="intro-content"><img class="intro-logo" src="assets/garden-of-eden-tech-logo.svg" alt="Garden of Eden Tech (Pty) Ltd logo"><p class="intro-caption">Where quality flows naturally</p><div class="intro-rule" aria-hidden="true"></div></div><button class="intro-skip" id="skipIntro" type="button">Skip intro <span aria-hidden="true">↗</span></button></div>
-<header><a class="brand" href="#home" aria-label="Garden of Eden Tech home"><img class="brand-logo" src="assets/garden-of-eden-tech-logo.svg" alt="Garden of Eden Tech"></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our process</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#contact" class="nav-cta">Request a quote ↗</a></nav></header>
+<header><a class="brand" href="#home" aria-label="Garden of Eden Tech home"><img class="brand-logo" src="assets/garden-of-eden-tech-logo.svg" alt="Garden of Eden Tech"></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#process">Our process</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#contact" class="nav-cta">Request a quote ↗</a></nav></header>
 <main id="main-content">
 <section class="hero" id="home"><div class="hero-content reveal"><div class="eyebrow">Garden of Eden Tech (Pty) Ltd</div><h1>Where quality<br>flows <em>naturally.</em></h1><p class="hero-copy">Professional plumbing and property solutions, delivered with care, precision and a commitment to doing things properly.</p><div class="actions"><a class="btn btn-gold" href="#contact">Start an enquiry ↗</a><a class="btn btn-outline" href="https://wa.me/c/27612837091" target="_blank" rel="noopener noreferrer">View our catalogue ↗</a><a class="btn btn-outline" href="#services">Explore our services</a></div></div><div class="hero-note">Reliable work. Thoughtful service.</div></section>
 <section class="quick-help" id="quick-help" aria-labelledby="quickHelpTitle">
@@ -352,6 +370,12 @@ footer{padding-left:var(--page-gutter);padding-right:var(--page-gutter)}
 </div>
 </section>
 <section class="services" id="services"><div class="services-heading reveal"><div><div class="section-kicker">What we do</div><h2 class="section-title">Practical solutions.<br>Lasting confidence.</h2></div><p class="section-copy">Get in touch to discuss your requirements and find the right solution for your property.</p></div><div class="service-grid"><article class="service reveal"><div class="service-number">01 / PLUMBING</div><h3>Plumbing solutions</h3><p>Professional plumbing services for property needs, maintenance and improvements.</p></article><article class="service reveal"><div class="service-number">02 / REPAIRS</div><h3>Repairs & maintenance</h3><p>Attention to property issues with a focus on dependable, practical solutions.</p></article><article class="service reveal"><div class="service-number">03 / INSTALLATIONS</div><h3>Installations</h3><p>Installation support for plumbing and related property requirements.</p></article><article class="service reveal"><div class="service-number">04 / PROPERTY</div><h3>Property services</h3><p>Discuss your project with our team and let us understand what your property needs.</p></article></div></section>
+<section class="work" id="work" aria-labelledby="workTitle">
+<div class="work-inner">
+<div class="work-heading reveal"><div><div class="section-kicker">Selected projects</div><h2 class="section-title" id="workTitle">Our work.<br>Made to speak for itself.</h2></div><p class="section-copy">A closer look at projects and installations from Garden of Eden Tech. This gallery will grow as the team adds its completed work.</p></div>
+<div class="work-empty reveal"><div><div class="work-empty-mark" aria-hidden="true">✳</div><h3>Our project gallery is coming soon.</h3><p>We’re preparing this space for real project photos and details, so you can explore the work completed by our team.</p><span class="work-status">Project gallery in preparation</span></div></div>
+</div>
+</section>
 <section class="faq" id="faq">
 <div class="faq-intro reveal"><div class="section-kicker">A few helpful answers</div><h2 class="section-title">Before you get in touch.</h2><p class="section-copy">If you are unsure what to include in your enquiry, these quick answers can help.</p></div>
 <div class="faq-list">
