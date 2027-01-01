@@ -9,15 +9,118 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--forest:#071b16;--green:#174b34;--gold:#d5b56b;--cream:#f5f3eb;--ink:#17251c;--muted:#748076}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(ellipse at 15% 15%,#1b5038 0,transparent 42%),radial-gradient(ellipse at 90% 85%,#153b2a 0,transparent 40%),var(--forest);display:grid;place-items:center;padding:30px;overflow-x:hidden}.orb{position:fixed;width:520px;height:520px;border:1px solid #d5b56b25;border-radius:50%;pointer-events:none}.orb:before,.orb:after{content:"";position:absolute;inset:25px;border:1px solid #d5b56b15;border-radius:50%}.orb:after{inset:58px}.orb.one{left:-260px;top:-260px}.orb.two{right:-300px;bottom:-300px}.shell{position:relative;width:min(100%,1050px);min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;background:#f8f7f1;border:1px solid #d5b56b50;border-radius:18px 90px 18px 18px;overflow:hidden;box-shadow:0 35px 100px #0005}.story{position:relative;padding:64px 58px;background:linear-gradient(145deg,#0b241a,#17452f);color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.story:after{content:"";position:absolute;width:440px;height:440px;right:-220px;bottom:-230px;border:1px solid #d5b56b50;border-radius:50%;box-shadow:0 0 0 25px #d5b56b0b,0 0 0 55px #d5b56b08}.logo{width:min(100%,240px);max-height:75px;object-fit:contain;object-position:left center}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h1{font:500 clamp(40px,5vw,60px)/1.05 'Playfair Display',serif;letter-spacing:-.03em;margin:22px 0 16px}.story p{max-width:360px;color:#c3d0c6;font-size:14px;line-height:1.85}.story-foot{position:relative;z-index:1;color:#a9b8ad;font-size:11px;letter-spacing:.08em}.panel{padding:68px clamp(30px,5vw,62px);display:flex;flex-direction:column;justify-content:center}.panel .eyebrow{color:#8a6c2d}.panel h2{font:500 35px 'Playfair Display',serif;margin:12px 0 8px}.sub{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 30px}.field{margin-bottom:17px}.field label{display:block;font-size:11px;font-weight:700;margin-bottom:8px;color:#4d5b50}.field input{width:100%;height:49px;border:1px solid #d8ded5;border-radius:8px;padding:0 14px;font:inherit;background:#f0f2ec;color:#7d887e}.field input:disabled{opacity:.72;cursor:not-allowed}.status{margin-top:10px;padding:17px 18px;border:1px solid #d5b56b75;border-radius:10px 28px 10px 10px;background:#f4f1e6;color:#59634f;font-size:12px;line-height:1.7}.status strong{display:block;color:#354737;margin-bottom:4px}.back{display:inline-flex;margin-top:27px;color:#315b40;font-size:12px;font-weight:700;text-decoration:none}.back:hover{color:#8a6c2d}.pill{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#6d784f;font-weight:700}.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#b8954f}@media(max-width:760px){body{padding:14px}.shell{grid-template-columns:1fr;min-height:0;border-radius:14px 52px 14px 14px}.story{padding:35px 28px;min-height:290px}.logo{width:190px}.story h1{font-size:42px;margin:18px 0 10px}.story p{font-size:12px}.story-foot{margin-top:30px}.panel{padding:38px 28px 42px}.panel h2{font-size:30px}}
+:root{--forest:#071b16;--green:#174b34;--gold:#d5b56b;--cream:#f5f3eb;--ink:#17251c;--muted:#748076}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(ellipse at 15% 15%,#1b5038 0,transparent 42%),radial-gradient(ellipse at 90% 85%,#153b2a 0,transparent 40%),var(--forest);display:grid;place-items:center;padding:30px;overflow-x:hidden}.orb{position:fixed;width:520px;height:520px;border:1px solid #d5b56b25;border-radius:50%;pointer-events:none}.orb:before,.orb:after{content:"";position:absolute;inset:25px;border:1px solid #d5b56b15;border-radius:50%}.orb:after{inset:58px}.orb.one{left:-260px;top:-260px}.orb.two{right:-300px;bottom:-300px}.shell{position:relative;width:min(100%,1050px);min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;background:#f8f7f1;border:1px solid #d5b56b50;border-radius:18px 90px 18px 18px;overflow:hidden;box-shadow:0 35px 100px #0005}.story{position:relative;padding:64px 58px;background:linear-gradient(145deg,#0b241a,#17452f);color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.story:after{content:"";position:absolute;width:440px;height:440px;right:-220px;bottom:-230px;border:1px solid #d5b56b50;border-radius:50%;box-shadow:0 0 0 25px #d5b56b0b,0 0 0 55px #d5b56b08}.logo{width:min(100%,240px);max-height:75px;object-fit:contain;object-position:left center}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h1{font:500 clamp(40px,5vw,60px)/1.05 'Playfair Display',serif;letter-spacing:-.03em;margin:22px 0 16px}.story p{max-width:360px;color:#c3d0c6;font-size:14px;line-height:1.85}.story-foot{position:relative;z-index:1;color:#a9b8ad;font-size:11px;letter-spacing:.08em}.panel{padding:68px clamp(30px,5vw,62px);display:flex;flex-direction:column;justify-content:center}.panel .eyebrow{color:#8a6c2d}.panel h2{font:500 35px 'Playfair Display',serif;margin:12px 0 8px}.sub{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 30px}.field{margin-bottom:17px}.field label{display:block;font-size:11px;font-weight:700;margin-bottom:8px;color:#4d5b50}.field input{width:100%;height:49px;border:1px solid #d8ded5;border-radius:8px;padding:0 14px;font:inherit;background:#f0f2ec;color:var(--ink);outline:none}.field input:focus{border-color:#a88b4b;box-shadow:0 0 0 3px #d5b56b25}.btn{width:100%;height:50px;border:0;border-radius:7px 22px 7px 7px;background:var(--green);color:#fff;font:700 12px 'DM Sans';letter-spacing:.08em;text-transform:uppercase;cursor:pointer;margin-top:7px;transition:.2s}.btn:hover{background:#0d3523;transform:translateY(-1px)}.btn:disabled{opacity:.55;cursor:wait;transform:none}.status{margin-top:17px;padding:15px 17px;border:1px solid #d5b56b75;border-radius:10px 25px 10px 10px;background:#f4f1e6;color:#59634f;font-size:12px;line-height:1.7;display:none}.status.show{display:block}.status.error{border-color:#d8a6a0;background:#fbefed;color:#873d35}.back{display:inline-flex;margin-top:25px;color:#315b40;font-size:12px;font-weight:700;text-decoration:none}.back:hover{color:#8a6c2d}.pill{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#6d784f;font-weight:700}.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#b8954f}.hidden{display:none!important}.signed{padding:18px;border:1px solid #d8ded5;border-radius:12px;background:#f1f3ec}.signed strong{display:block;font:500 23px 'Playfair Display',serif;margin-bottom:7px}.signed p{font-size:13px;color:var(--muted);line-height:1.7}.signed .btn{margin-top:12px}.fine{font-size:10px;color:#899187;line-height:1.6;margin-top:14px}@media(max-width:760px){body{padding:14px}.shell{grid-template-columns:1fr;min-height:0;border-radius:14px 52px 14px 14px}.story{padding:35px 28px;min-height:290px}.logo{width:190px}.story h1{font-size:42px;margin:18px 0 10px}.story p{font-size:12px}.story-foot{margin-top:30px}.panel{padding:38px 28px 42px}.panel h2{font-size:30px}}
 </style>
 </head>
 <body><div class="orb one"></div><div class="orb two"></div>
 <main class="shell">
-<section class="story"><img class="logo" src="assets/garden-of-eden-tech-logo.svg" alt="Garden of Eden Tech (Pty) Ltd"><div><div class="eyebrow">Private workspace</div><h1>Good work.<br>Well managed.</h1><p>A dedicated space for the Garden of Eden Tech team to manage its project portfolio and showcase completed work.</p></div><div class="story-foot">GARDEN OF EDEN TECH · OWNER PORTAL</div></section>
-<section class="panel"><div class="pill">Owner access</div><h2>Welcome back.</h2><p class="sub">The private owner workspace is being prepared.</p>
-<div class="field"><label for="email">Owner email</label><input id="email" type="email" placeholder="Available when setup is complete" disabled></div>
-<div class="field"><label for="password">Password</label><input id="password" type="password" placeholder="Secure sign-in coming soon" disabled></div>
-<div class="status"><strong>Secure access is not active yet.</strong>Owner sign-in and project uploads will be enabled after the authentication and storage service is connected. No login details are being collected on this page.</div>
+<section class="story"><img class="logo" src="assets/garden-of-eden-tech-logo.svg" alt="Garden of Eden Tech (Pty) Ltd"><div><div class="eyebrow">Private workspace</div><h1>Good work.<br>Well managed.</h1><p>A dedicated space for the Garden of Eden Tech owner to manage the project portfolio and showcase completed work.</p></div><div class="story-foot">GARDEN OF EDEN TECH · OWNER PORTAL</div></section>
+<section class="panel">
+<div class="pill">Owner access</div>
+<div id="loginView"><h2>Welcome back.</h2><p class="sub">Sign in with the owner account to access the private workspace.</p>
+<form id="loginForm">
+<div class="field"><label for="email">Owner email</label><input id="email" type="email" autocomplete="username" placeholder="name@example.com" required></div>
+<div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required></div>
+<button class="btn" id="loginButton" type="submit">Sign in securely</button>
+</form>
+<p class="fine">Access is restricted to the pre-approved owner account. There is no public sign-up on this page.</p>
+</div>
+<div id="signedView" class="hidden"><h2>Access verified.</h2><p class="sub">You are signed in to the Garden of Eden Tech owner account.</p><div class="signed"><strong>Owner workspace</strong><p>Your secure session is active. The project management tools will appear here once the gallery controls are connected.</p><button class="btn" id="logoutButton" type="button">Sign out</button></div></div>
+<div id="status" class="status" role="status" aria-live="polite"></div>
 <a class="back" href="./">← Back to the Garden of Eden website</a>
-</section></main></body></html>
+</section></main>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+// Add the project's public URL and anon/publishable key from
+// Supabase → Project Settings → API. Never use a service_role key here.
+const SUPABASE_URL = 'PASTE_YOUR_SUPABASE_PROJECT_URL';
+const SUPABASE_ANON_KEY = 'PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY';
+
+const statusBox = document.getElementById('status');
+const loginView = document.getElementById('loginView');
+const signedView = document.getElementById('signedView');
+const loginButton = document.getElementById('loginButton');
+let supabase = null;
+
+function showStatus(message, error = false) {
+  statusBox.textContent = message;
+  statusBox.className = 'status show' + (error ? ' error' : '');
+}
+function showLogin() {
+  loginView.classList.remove('hidden');
+  signedView.classList.add('hidden');
+}
+function showSignedIn() {
+  loginView.classList.add('hidden');
+  signedView.classList.remove('hidden');
+  statusBox.className = 'status';
+}
+function configured() {
+  return SUPABASE_URL.startsWith('https://') &&
+    !SUPABASE_URL.includes('PASTE_') &&
+    SUPABASE_ANON_KEY.length > 20 &&
+    !SUPABASE_ANON_KEY.includes('PASTE_');
+}
+async function checkOwner(user) {
+  const { data, error } = await supabase
+    .from('site_admins')
+    .select('user_id')
+    .eq('user_id', user.id)
+    .maybeSingle();
+  if (error) throw error;
+  return Boolean(data);
+}
+async function restoreSession() {
+  if (!configured()) {
+    showStatus('Supabase connection details still need to be added to this page before sign-in can work.', true);
+    return;
+  }
+  supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  const { data: { session } } = await supabase.auth.getSession();
+  if (!session) return;
+  try {
+    if (await checkOwner(session.user)) showSignedIn();
+    else {
+      await supabase.auth.signOut();
+      showStatus('This account is not authorised to access the owner workspace.', true);
+    }
+  } catch (error) {
+    showStatus('Could not verify owner permissions. Please try again or contact the site administrator.', true);
+  }
+}
+document.getElementById('loginForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!configured()) {
+    showStatus('Connection setup is not complete yet. Add the Supabase project URL and public anon/publishable key first.', true);
+    return;
+  }
+  if (!supabase) supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  loginButton.disabled = true;
+  loginButton.textContent = 'Verifying access…';
+  try {
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+    const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+    if (!data.user || !(await checkOwner(data.user))) {
+      await supabase.auth.signOut();
+      throw new Error('This account is not authorised to access the owner workspace.');
+    }
+    showSignedIn();
+  } catch (error) {
+    showStatus(error.message || 'Sign-in failed. Check your details and try again.', true);
+  } finally {
+    loginButton.disabled = false;
+    loginButton.textContent = 'Sign in securely';
+  }
+});
+document.getElementById('logoutButton').addEventListener('click', async () => {
+  if (supabase) await supabase.auth.signOut();
+  showLogin();
+  document.getElementById('password').value = '';
+  showStatus('You have been signed out.');
+});
+restoreSession();
+</script>
+</body></html>
