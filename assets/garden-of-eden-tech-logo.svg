@@ -1,12 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 370" role="img" aria-labelledby="title desc">
-<title id="title">Garden of Eden Tech (Pty) Ltd</title><desc id="desc">Green leaves, a white house roof, the company name and flowing green lines.</desc>
-<defs><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6ed00"/><stop offset="1" stop-color="#3abf37"/></linearGradient><linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#29a84b"/><stop offset=".55" stop-color="#9ee500"/><stop offset="1" stop-color="#3bbf36"/></linearGradient></defs>
-<g fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M240 165 450 22 655 165"/><path d="M555 92V44h35v74"/></g><path d="M415 100h30v30h-30zM455 100h30v30h-30zM415 140h30v30h-30zM455 140h30v30h-30z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 400" role="img" aria-labelledby="title desc">
+<title id="title">Garden of Eden Tech (Pty) Ltd</title>
+<desc id="desc">Green leaves, a white house roof, the company name and flowing green lines.</desc>
+<defs>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6ed00"/><stop offset="1" stop-color="#3abf37"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#29a84b"/><stop offset=".55" stop-color="#9ee500"/><stop offset="1" stop-color="#3bbf36"/></linearGradient>
+</defs>
+<g fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M240 165 450 22 655 165"/><path d="M555 92V44h35v74"/></g>
+<path d="M415 100h30v30h-30zM455 100h30v30h-30zM415 140h30v30h-30zM455 140h30v30h-30z" fill="#fff"/>
 <g fill="url(#leaf)"><path d="M155 252C42 236 8 163 14 104c92 10 155 58 141 148Z"/><path d="M153 250C122 125 173 50 252 8c26 100-5 189-99 242Z"/><path d="M720 135C647 108 638 61 651 22c73 10 113 49 102 103Z"/><path d="M760 128C760 49 802 9 860 0c14 71-15 125-83 144Z"/></g>
 <path d="M824 121c-19-38 13-70 40-94 4 40-2 60-40 94Z" fill="#071b16" stroke="#19a88a" stroke-width="8"/>
+<!-- Keep the flowing lines below the lettering so the legal company suffix stays fully clear. -->
+<path d="M75 340C185 265 250 320 355 340s175-72 295-10 145 15 190 3" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
+<path d="M85 362c130-62 195-8 280 5 90 14 125-28 177-22" fill="none" stroke="#32a84d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1070 341c110-18 170-18 260 12" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
 <text x="285" y="246" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="1">GARDEN OF EDEN TECH</text>
 <text x="760" y="315" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="5">(PTY) LTD</text>
-<path d="M75 305C185 230 250 285 355 305s175-72 295-10 145 15 190 3" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
-<path d="M85 327c130-62 195-8 280 5 90 14 125-28 177-22" fill="none" stroke="#32a84d" stroke-width="8" stroke-linecap="round"/>
-<path d="M1070 306c110-18 170-18 260 12" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
 </svg>
